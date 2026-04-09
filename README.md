@@ -2,10 +2,10 @@
 <h2>Cyber Security Projects:</h2>
 
 - <b>Azure Honey Pot Visualization</b>
-  - [](https://github.com/Juki619/HoneyPotVisualization)
+  - [yo](https://github.com/Juki619/HoneyPotVisualization)
 
 - <b>ELK Stack SIEM Homelab</b>
-  - [](https://github.com/Juki619/SIEMHomelab)
+  - [yo](https://github.com/Juki619/SIEMHomelab)
 
 
 
